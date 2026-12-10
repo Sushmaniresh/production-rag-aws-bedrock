@@ -10,6 +10,8 @@
 
 </div>
 
+> **Credit:** Built while following DSwithBappy's ATLAS Enterprise AI course ([original repo](https://github.com/entbappy/ATLAS-Enterprise-AI)). I'm rebuilding it step by step to learn production RAG on AWS.
+
 ---
 
 ## Overview
